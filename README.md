@@ -349,6 +349,8 @@ Should you find value in our paper and this repository, we would be most gratefu
 
 # Multi-Agents Datasets and Benchmarks
 
+\[2026/11\] PACE: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs. Seyed Mahmoud Sajjadi Mohammadabadi. [\[paper\]](https://arxiv.org/abs/2611.17610) [\[code\]](https://github.com/mahmoudsajjadi/pace)
+
 \[2026/11\] Measuring AI Agents as Teammates with Collaborative Intelligence. Sean Wu et al. [\[paper\]](https://arxiv.org/abs/2611.02633) [\[code\]](https://github.com/zou-group/collaborative-intelligence)
 
 \[2026/10\] TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information. Chanwoo Park et al. [\[paper\]](https://arxiv.org/abs/2610.37571)
